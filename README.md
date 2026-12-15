@@ -76,21 +76,6 @@
 
 - [Whitepaper: Soberanía de Datos en Psicoterapia Digital / Data Sovereignty in Digital Psychotherapy](https://github.com/Cortex-psylead/Cortex-psylead/blob/main/papers/WHITEPAPER.md)
 
----
-
-## 🗺️ Hoja de Ruta / Roadmap
-
-**[ES]**
-- **Q3 2026:** RFCs base publicados, primeros módulos humanizados
-- **Q4 2026:** Validación clínica piloto con colegas psicólogos
-- **Q1 2027:** Integración con hardware biométrico (wearables)
-- **2027+:** Federación de nodos clínicos para investigación descentralizada (DeSci)
-
-**[EN]**
-- **Q3 2026:** Base RFCs published, first modules humanized
-- **Q4 2026:** Clinical pilot validation with psychologist colleagues
-- **Q1 2027:** Biometric hardware integration (wearables)
-- **2027+:** Federation of clinical nodes for decentralized science (DeSci)
 
 ---
 
